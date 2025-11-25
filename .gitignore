@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+*.sqlite3
+
+# Node (Frontend用・未来のために書いておく)
+node_modules/
+dist/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
